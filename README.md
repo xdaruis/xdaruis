@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-As LLMs advance, software engineering may become language-agnostic and increasingly independent of manual coding.
+As LLMs advance, writing code by hand matters less. What matters more is solid engineering, good marketing, and knowing what a great product looks like to clients.
 
 ## Notes to self
 

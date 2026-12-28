@@ -2,7 +2,7 @@
 
 **Software Engineer**
 
-As LLMs advance, writing code by hand matters less. What matters more is solid engineering, good marketing, and knowing what a great product looks like to clients.
+As LLMs advance, writing code by hand will be obsolete. Solid engineering, building systems that work, marketing, and good product design will rule.
 
 ## Notes to self
 

@@ -14,4 +14,4 @@ As LLMs advance, writing code by hand will be obsolete. Solid engineering, build
 
 ## Contact
 
-Have a product idea you want built? Email [rozdaruis@gmail.com](mailto:rozdaruis@gmail.com)
+Have an idea you want built? Email [rozdaruis@gmail.com](mailto:rozdaruis@gmail.com)
